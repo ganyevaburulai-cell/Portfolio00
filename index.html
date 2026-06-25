@@ -1,0 +1,1553 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ганыева Бурулай | Портфолио</title>
+
+    <!-- Подключаем шрифт Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+
+    <!-- Подключаем иконки Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+    <style>
+        /* ============================================================ */
+        /* ===================== ГЛОБАЛЬНЫЕ СТИЛИ ====================== */
+        /* ============================================================ */
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: "Inter", sans-serif;
+            background-color: #f8fafc;
+            color: #0f172a;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* ============================================================ */
+        /* ===================== ШАПКА И НАВИГАЦИЯ ===================== */
+        /* ============================================================ */
+
+        header {
+            background-color: #ffffff;
+            border-bottom: 1px solid #e2e8f0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            backdrop-filter: blur(8px);
+            background-color: rgba(255, 255, 255, 0.85);
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 16px 0;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .logo {
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: #0f172a;
+            text-decoration: none;
+            letter-spacing: -1px;
+        }
+
+        .logo span {
+            color: #2563eb;
+        }
+
+        .nav-right {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .nav-menu {
+            display: flex;
+            gap: 8px;
+            list-style: none;
+            flex-wrap: wrap;
+        }
+
+        .nav-menu li {
+            display: inline;
+        }
+
+        .nav-link {
+            display: inline-block;
+            padding: 8px 18px;
+            border-radius: 40px;
+            text-decoration: none;
+            color: #475569;
+            font-weight: 500;
+            font-size: 0.95rem;
+            transition: all 0.2s;
+            cursor: pointer;
+            background: transparent;
+            border: none;
+        }
+
+        .nav-link:hover {
+            background-color: #f1f5f9;
+            color: #0f172a;
+        }
+
+        .nav-link.active {
+            background-color: #0f172a;
+            color: #ffffff;
+        }
+
+        /* ============================================================ */
+        /* ===================== ПЕРЕКЛЮЧАТЕЛЬ ЯЗЫКОВ ================== */
+        /* ============================================================ */
+
+        .language-switcher {
+            display: flex;
+            gap: 4px;
+            background: #f1f5f9;
+            padding: 4px;
+            border-radius: 40px;
+        }
+
+        .lang-btn {
+            padding: 6px 14px;
+            border: none;
+            background: transparent;
+            border-radius: 30px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            color: #64748b;
+            cursor: pointer;
+            transition: all 0.2s;
+            font-family: "Inter", sans-serif;
+        }
+
+        .lang-btn:hover {
+            color: #0f172a;
+        }
+
+        .lang-btn.active {
+            background: #ffffff;
+            color: #0f172a;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+        }
+
+        /* ============================================================ */
+        /* ===================== СТРАНИЦЫ (вкладки) ==================== */
+        /* ============================================================ */
+
+        .page {
+            display: none;
+            animation: fadeIn 0.4s ease-out;
+            padding: 40px 0 60px;
+        }
+
+        .page.active {
+            display: block;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* ============================================================ */
+        /* ===================== ГЛАВНАЯ (Hero) ======================== */
+        /* ============================================================ */
+
+        .hero {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+            min-height: 70vh;
+        }
+
+        .hero-content h1 {
+            font-size: 3.8rem;
+            font-weight: 700;
+            line-height: 1.1;
+            letter-spacing: -2px;
+            margin-bottom: 20px;
+        }
+
+        .hero-content .highlight {
+            color: #2563eb;
+        }
+
+        .hero-content p {
+            font-size: 1.2rem;
+            color: #475569;
+            max-width: 500px;
+            margin-bottom: 30px;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: #0f172a;
+            color: #fff;
+            padding: 14px 36px;
+            border-radius: 40px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: background 0.3s, transform 0.2s;
+            border: none;
+            cursor: pointer;
+        }
+
+        .btn:hover {
+            background-color: #1e293b;
+            transform: translateY(-2px);
+        }
+
+        .btn:active {
+            transform: scale(0.97);
+        }
+
+        .hero-image img {
+            width: 100%;
+            max-width: 400px;
+            height: auto;
+            border-radius: 20px;
+            box-shadow: 0 20px 40px -12px rgba(0, 0, 0, 0.15);
+            object-fit: cover;
+            aspect-ratio: 1 / 1;
+        }
+
+        /* ============================================================ */
+        /* ===================== СТРАНИЦА "ОБО МНЕ" =================== */
+        /* ============================================================ */
+
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1.5fr;
+            gap: 50px;
+            align-items: start;
+        }
+
+        .about-image img {
+            width: 100%;
+            border-radius: 20px;
+            box-shadow: 0 12px 30px -12px rgba(0, 0, 0, 0.1);
+        }
+
+        .about-text h2 {
+            font-size: 2.2rem;
+            margin-bottom: 10px;
+            letter-spacing: -1px;
+        }
+
+        .about-text .subhead {
+            color: #2563eb;
+            font-weight: 600;
+            margin-bottom: 20px;
+            display: block;
+        }
+
+        .about-text p {
+            color: #334155;
+            margin-bottom: 16px;
+        }
+
+        .about-stats {
+            display: flex;
+            gap: 40px;
+            margin-top: 30px;
+            padding-top: 20px;
+            border-top: 1px solid #e2e8f0;
+        }
+
+        .stat-item {
+            text-align: center;
+        }
+
+        .stat-item .number {
+            font-size: 2rem;
+            font-weight: 700;
+            color: #0f172a;
+        }
+
+        .stat-item .label {
+            color: #64748b;
+            font-size: 0.9rem;
+        }
+
+        /* ============================================================ */
+        /* ===================== СТРАНИЦА "НАВЫКИ" ===================== */
+        /* ============================================================ */
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 30px;
+            margin-top: 20px;
+        }
+
+        .skill-card {
+            background: #fff;
+            padding: 30px;
+            border-radius: 16px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+            border: 1px solid #f1f5f9;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .skill-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 20px 30px -12px rgba(0, 0, 0, 0.08);
+        }
+
+        .skill-card i {
+            font-size: 2.5rem;
+            color: #2563eb;
+            margin-bottom: 16px;
+        }
+
+        .skill-card h3 {
+            font-size: 1.1rem;
+            margin-bottom: 8px;
+        }
+
+        .skill-card ul {
+            list-style: none;
+            padding: 0;
+            margin-top: 12px;
+        }
+
+        .skill-card ul li {
+            padding: 6px 0 6px 28px;
+            position: relative;
+            color: #475569;
+            font-size: 0.9rem;
+            border-bottom: 1px solid #f1f5f9;
+        }
+
+        .skill-card ul li:last-child {
+            border-bottom: none;
+        }
+
+        .skill-card ul li::before {
+            content: "▸";
+            position: absolute;
+            left: 0;
+            color: #2563eb;
+            font-weight: 700;
+        }
+
+        /* ============================================================ */
+        /* ===================== СТРАНИЦА "ПРОЕКТЫ" ==================== */
+        /* ============================================================ */
+
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+            margin-top: 20px;
+        }
+
+        .project-item {
+            background: #fff;
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+            border: 1px solid #f1f5f9;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .project-item:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 20px 30px -12px rgba(0, 0, 0, 0.08);
+        }
+
+        .project-item a {
+            display: block;
+            text-decoration: none;
+            color: inherit;
+        }
+
+        .project-item a:hover img {
+            transform: scale(1.02);
+            transition: transform 0.3s ease;
+        }
+
+        .project-item img {
+            transition: transform 0.3s ease;
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+            display: block;
+        }
+
+        .project-info {
+            padding: 20px 24px 24px;
+        }
+
+        .project-info h3 {
+            font-size: 1.1rem;
+            margin-bottom: 4px;
+        }
+
+        .project-info p {
+            color: #64748b;
+            font-size: 0.9rem;
+        }
+
+        .project-tag {
+            display: inline-block;
+            background: #eef2ff;
+            color: #2563eb;
+            font-size: 0.7rem;
+            font-weight: 600;
+            padding: 4px 12px;
+            border-radius: 40px;
+            margin-top: 10px;
+            letter-spacing: 0.3px;
+        }
+
+        /* ============================================================ */
+        /* ===================== СТРАНИЦА "КОНТАКТЫ" =================== */
+        /* ============================================================ */
+
+        .contact-wrapper {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            margin-top: 20px;
+        }
+
+        .contact-info h2 {
+            font-size: 2rem;
+            letter-spacing: -1px;
+            margin-bottom: 16px;
+        }
+
+        .contact-info p {
+            color: #475569;
+            margin-bottom: 30px;
+        }
+
+        .contact-details {
+            list-style: none;
+        }
+
+        .contact-details li {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            margin-bottom: 16px;
+            color: #334155;
+            word-break: break-word;
+        }
+
+        .contact-details i {
+            width: 24px;
+            color: #2563eb;
+            font-size: 1.2rem;
+            flex-shrink: 0;
+        }
+
+        .contact-form input,
+        .contact-form textarea {
+            width: 100%;
+            padding: 14px 18px;
+            border: 1px solid #e2e8f0;
+            border-radius: 12px;
+            font-family: inherit;
+            font-size: 1rem;
+            background: #fff;
+            transition: border 0.2s;
+            margin-bottom: 16px;
+        }
+
+        .contact-form input:focus,
+        .contact-form textarea:focus {
+            outline: none;
+            border-color: #2563eb;
+            box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+        }
+
+        .contact-form textarea {
+            min-height: 140px;
+            resize: vertical;
+        }
+
+        .contact-form .btn {
+            width: 100%;
+            text-align: center;
+        }
+
+        /* ============================================================ */
+        /* ===================== ФУТЕР ================================= */
+        /* ============================================================ */
+
+        .footer {
+            border-top: 1px solid #e2e8f0;
+            padding: 32px 0;
+            text-align: center;
+            color: #64748b;
+            margin-top: 20px;
+        }
+
+        .footer .socials {
+            display: flex;
+            justify-content: center;
+            gap: 24px;
+            margin-bottom: 12px;
+            flex-wrap: wrap;
+        }
+
+        .footer .socials a {
+            color: #475569;
+            font-size: 1.4rem;
+            transition: color 0.2s;
+        }
+
+        .footer .socials a:hover {
+            color: #0f172a;
+        }
+
+        /* ============================================================ */
+        /* ============================================================ */
+        /* ===================== АДАПТИВНОСТЬ ========================== */
+        /* ============================================================ */
+        /* ============================================================ */
+
+        /* ===== ПЛАНШЕТЫ (до 1024px) ===== */
+        @media (max-width: 1024px) {
+            .hero-content h1 {
+                font-size: 3rem;
+            }
+
+            .hero-image img {
+                max-width: 320px;
+            }
+
+            .skills-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .projects-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        /* ===== ПЛАНШЕТЫ И БОЛЬШИЕ ТЕЛЕФОНЫ (до 992px) ===== */
+        @media (max-width: 992px) {
+            .hero {
+                grid-template-columns: 1fr;
+                text-align: center;
+                gap: 30px;
+                min-height: auto;
+                padding: 20px 0;
+            }
+
+            .hero-content p {
+                margin-left: auto;
+                margin-right: auto;
+            }
+
+            .hero-image img {
+                max-width: 280px;
+                margin: 0 auto;
+            }
+
+            .about-grid {
+                grid-template-columns: 1fr;
+                gap: 30px;
+            }
+
+            .about-image img {
+                max-width: 350px;
+                margin: 0 auto;
+                display: block;
+            }
+
+            .about-text {
+                text-align: center;
+            }
+
+            .about-stats {
+                justify-content: center;
+            }
+
+            .contact-wrapper {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+        }
+
+        /* ===== ТЕЛЕФОНЫ (до 768px) ===== */
+        @media (max-width: 768px) {
+            .navbar {
+                flex-direction: column;
+                align-items: stretch;
+                gap: 12px;
+                padding: 12px 0;
+            }
+
+            .logo {
+                text-align: center;
+                font-size: 1.6rem;
+            }
+
+            .nav-right {
+                flex-direction: column;
+                align-items: stretch;
+                gap: 12px;
+            }
+
+            .nav-menu {
+                justify-content: center;
+                gap: 4px;
+            }
+
+            .nav-link {
+                padding: 6px 12px;
+                font-size: 0.8rem;
+            }
+
+            .language-switcher {
+                align-self: center;
+            }
+
+            .hero-content h1 {
+                font-size: 2.4rem;
+                letter-spacing: -1px;
+            }
+
+            .hero-content p {
+                font-size: 1rem;
+            }
+
+            .hero-image img {
+                max-width: 220px;
+            }
+
+            .btn {
+                padding: 12px 28px;
+                font-size: 0.95rem;
+            }
+
+            .about-text h2 {
+                font-size: 1.8rem;
+            }
+
+            .about-stats {
+                flex-direction: row;
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 20px;
+            }
+
+            .stat-item .number {
+                font-size: 1.6rem;
+            }
+
+            .skills-grid {
+                grid-template-columns: 1fr 1fr;
+                gap: 16px;
+            }
+
+            .skill-card {
+                padding: 20px;
+            }
+
+            .skill-card i {
+                font-size: 2rem;
+            }
+
+            .skill-card h3 {
+                font-size: 1rem;
+            }
+
+            .projects-grid {
+                grid-template-columns: 1fr 1fr;
+                gap: 16px;
+            }
+
+            .project-item img {
+                height: 160px;
+            }
+
+            .project-info {
+                padding: 16px 18px 18px;
+            }
+
+            .project-info h3 {
+                font-size: 1rem;
+            }
+
+            .contact-info h2 {
+                font-size: 1.6rem;
+            }
+
+            .contact-details li {
+                font-size: 0.95rem;
+            }
+
+            .contact-form input,
+            .contact-form textarea {
+                padding: 12px 16px;
+                font-size: 0.95rem;
+            }
+        }
+
+        /* ===== МАЛЕНЬКИЕ ТЕЛЕФОНЫ (до 480px) ===== */
+        @media (max-width: 480px) {
+            .container {
+                padding: 0 12px;
+            }
+
+            .logo {
+                font-size: 1.4rem;
+            }
+
+            .nav-link {
+                padding: 5px 10px;
+                font-size: 0.7rem;
+            }
+
+            .lang-btn {
+                padding: 4px 10px;
+                font-size: 0.7rem;
+            }
+
+            .hero-content h1 {
+                font-size: 1.8rem;
+            }
+
+            .hero-content p {
+                font-size: 0.9rem;
+            }
+
+            .hero-image img {
+                max-width: 180px;
+            }
+
+            .btn {
+                padding: 10px 24px;
+                font-size: 0.85rem;
+            }
+
+            .about-text h2 {
+                font-size: 1.5rem;
+            }
+
+            .about-text p {
+                font-size: 0.9rem;
+            }
+
+            .about-stats {
+                gap: 12px;
+            }
+
+            .stat-item .number {
+                font-size: 1.3rem;
+            }
+
+            .stat-item .label {
+                font-size: 0.75rem;
+            }
+
+            .skills-grid {
+                grid-template-columns: 1fr;
+                gap: 14px;
+            }
+
+            .skill-card {
+                padding: 16px;
+            }
+
+            .skill-card i {
+                font-size: 1.6rem;
+                margin-bottom: 10px;
+            }
+
+            .skill-card h3 {
+                font-size: 1rem;
+            }
+
+            .skill-card ul li {
+                font-size: 0.8rem;
+                padding: 4px 0 4px 22px;
+            }
+
+            .projects-grid {
+                grid-template-columns: 1fr;
+                gap: 14px;
+            }
+
+            .project-item img {
+                height: 140px;
+            }
+
+            .project-info {
+                padding: 12px 14px 14px;
+            }
+
+            .project-info h3 {
+                font-size: 0.95rem;
+            }
+
+            .project-info p {
+                font-size: 0.8rem;
+            }
+
+            .contact-info h2 {
+                font-size: 1.4rem;
+            }
+
+            .contact-details li {
+                font-size: 0.85rem;
+                gap: 12px;
+            }
+
+            .contact-details i {
+                font-size: 1rem;
+                width: 20px;
+            }
+
+            .contact-form input,
+            .contact-form textarea {
+                padding: 10px 14px;
+                font-size: 0.9rem;
+            }
+
+            .footer .socials {
+                gap: 16px;
+            }
+
+            .footer .socials a {
+                font-size: 1.2rem;
+            }
+
+            .footer p {
+                font-size: 0.8rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ============================================================ -->
+    <!-- ===================== ШАПКА ================================= -->
+    <!-- ============================================================ -->
+    <header>
+        <div class="container">
+            <nav class="navbar">
+                <a href="#" class="logo"><span>BG</span></a>
+
+                <div class="nav-right">
+                    <ul class="nav-menu">
+                        <li><button class="nav-link active" data-page="home" data-i18n="nav.home">Главная</button></li>
+                        <li><button class="nav-link" data-page="about" data-i18n="nav.about">Обо мне</button></li>
+                        <li><button class="nav-link" data-page="skills" data-i18n="nav.skills">Навыки</button></li>
+                        <li><button class="nav-link" data-page="projects" data-i18n="nav.projects">Проекты</button></li>
+                        <li><button class="nav-link" data-page="contact" data-i18n="nav.contact">Контакты</button></li>
+                    </ul>
+
+                    <!-- Переключатель языков -->
+                    <div class="language-switcher">
+                        <button class="lang-btn active" data-lang="ru" title="Русский">RU</button>
+                        <button class="lang-btn" data-lang="en" title="English">EN</button>
+                        <button class="lang-btn" data-lang="kg" title="Кыргызча">KG</button>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ============================================================ -->
+    <!-- ===================== ОСНОВНОЙ КОНТЕНТ ====================== -->
+    <!-- ============================================================ -->
+    <main class="container">
+
+        <!-- ========================================================== -->
+        <!-- СТРАНИЦА: ГЛАВНАЯ -->
+        <!-- ========================================================== -->
+        <section id="page-home" class="page active">
+            <div class="hero">
+                <div class="hero-content">
+                    <h1>
+                        <span data-i18n="home.greeting">Привет, я</span> <br>
+                        <span class="highlight" data-i18n="home.name">Ганыева Бурулай</span>
+                    </h1>
+                    <p data-i18n="home.description">
+                        Разработчик веб-приложений и мультимедийных приложений
+                    </p>
+                    <a href="#" class="btn" onclick="navigateTo('projects')" data-i18n="home.btn">Смотреть проекты</a>
+                </div>
+                <div class="hero-image">
+                    <img src="WhatsApp Image 2026-06-25 at 11.38.06.jpeg  " alt="Фото">
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================================== -->
+        <!-- СТРАНИЦА: ОБО МНЕ -->
+        <!-- ========================================================== -->
+        <section id="page-about" class="page">
+            <div class="about-grid">
+                <div class="about-image">
+                    <img src="WhatsApp Image 2026-06-25 at 11.35.36.jpeg" alt="Фото">
+                </div>
+                <div class="about-text">
+                    <h2 data-i18n="about.title">Немного обо мне</h2>
+                    <span class="subhead" data-i18n="about.subhead">Начинающий разработчик</span>
+                    <p data-i18n="about.text1">
+                        Меня зовут Бурулай, я учусь на разработчика веб- и мультимедийных приложений.
+                    </p>
+                    <p data-i18n="about.text2">
+                        Я два года обучаюсь в Профессиональном лицее №67 имени Жумаша Раимкулова по специальности «Разработчик веб- и мультимедийных приложений». Опыта официальной работы у меня пока нет, однако во время обучения я проходила трёхмесячную производственную практику, где получила практические навыки и приняла участие в разработке множества проектов.
+                    </p>
+                    <div class="about-stats">
+                        <div class="stat-item">
+                            <div class="number" data-i18n="about.stat1.number">2</div>
+                            <div class="label" data-i18n="about.stat1.label">года обучения</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="number" data-i18n="about.stat2.number">10+</div>
+                            <div class="label" data-i18n="about.stat2.label">проектов</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="number" data-i18n="about.stat3.number">3</div>
+                            <div class="label" data-i18n="about.stat3.label">месяца практики</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================================== -->
+        <!-- СТРАНИЦА: НАВЫКИ -->
+        <!-- ========================================================== -->
+        <section id="page-skills" class="page">
+            <h2 style="font-size: 2rem; margin-bottom: 8px; letter-spacing: -1px;" data-i18n="skills.title">Что я умею</h2>
+            <p style="color: #64748b; margin-bottom: 30px;" data-i18n="skills.subtitle">Мои ключевые компетенции и инструменты</p>
+
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <i class="fas fa-code"></i>
+                    <h3 data-i18n="skills.card1.title">Frontend-разработка</h3>
+                    <ul>
+                        <li data-i18n="skills.card1.item1">HTML5</li>
+                        <li data-i18n="skills.card1.item2">CSS3</li>
+                        <li data-i18n="skills.card1.item3">JavaScript (ES6+)</li>
+                        <li data-i18n="skills.card1.item4">Адаптивная верстка</li>
+                        <li data-i18n="skills.card1.item5">Flexbox и Grid Layout</li>
+                    </ul>
+                </div>
+
+                <div class="skill-card">
+                    <i class="fas fa-paint-brush"></i>
+                    <h3 data-i18n="skills.card2.title">Веб-дизайн</h3>
+                    <ul>
+                        <li data-i18n="skills.card2.item1">UI/UX основы</li>
+                        <li data-i18n="skills.card2.item2">Создание современных интерфейсов</li>
+                        <li data-i18n="skills.card2.item3">Работа с цветами и типографикой</li>
+                        <li data-i18n="skills.card2.item4">Разработка макетов сайтов</li>
+                    </ul>
+                </div>
+
+                <div class="skill-card">
+                    <i class="fas fa-tools"></i>
+                    <h3 data-i18n="skills.card3.title">Инструменты разработки</h3>
+                    <ul>
+                        <li data-i18n="skills.card3.item1">Visual Studio Code</li>
+                        <li data-i18n="skills.card3.item2">Git и GitHub</li>
+                        <li data-i18n="skills.card3.item3">Figma</li>
+                        <li data-i18n="skills.card3.item4">Chrome DevTools</li>
+                    </ul>
+                </div>
+
+                <div class="skill-card">
+                    <i class="fas fa-image"></i>
+                    <h3 data-i18n="skills.card4.title">Мультимедийные технологии</h3>
+                    <ul>
+                        <li data-i18n="skills.card4.item1">Обработка изображений</li>
+                        <li data-i18n="skills.card4.item2">Создание графических материалов</li>
+                        <li data-i18n="skills.card4.item3">Подготовка контента для веб-сайтов</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================================== -->
+        <!-- СТРАНИЦА: ПРОЕКТЫ -->
+        <!-- ========================================================== -->
+        <section id="page-projects" class="page">
+            <h2 style="font-size: 2rem; margin-bottom: 8px; letter-spacing: -1px;" data-i18n="projects.title">Мои проекты</h2>
+            <p style="color: #64748b; margin-bottom: 30px;" data-i18n="projects.subtitle">Несколько работ, которыми я горжусь</p>
+
+            <div class="projects-grid">
+                <!-- Проект 1 -->
+                <div class="project-item">
+                    <a href="file:///C:/Users/Acer/Desktop/%D0%9D%D0%BE%D0%B2%D0%B0%D1%8F%20%D0%BF%D0%B0%D0%BF%D0%BA%D0%B0%20(5)/index.html" target="_blank">
+                        <img src="Screenshot_16 (1).png" alt="Сайт лицея">
+                    </a>
+                    <div class="project-info">
+                        <h3 data-i18n="projects.project1.title">Сайт лицея</h3>
+                        <p data-i18n="projects.project1.desc">Разработала сайт для Профессионального лицея №67</p>
+                        <span class="project-tag" data-i18n="projects.project1.tag">HTML/CSS/JS</span>
+                    </div>
+                </div>
+
+                <!-- Проект 2 -->
+                <div class="project-item">
+                    <img src="48.png" alt="ID карточки студентов">
+                    <div class="project-info">
+                        <h3 data-i18n="projects.project2.title">ID карточки студентов</h3>
+                        <p data-i18n="projects.project2.desc">Дизайн идентификационных карточек для студентов</p>
+                        <span class="project-tag" data-i18n="projects.project2.tag">Веб-дизайн</span>
+                    </div>
+                </div>
+
+                <!-- Проект 3 -->
+                <div class="project-item">
+                    <a href="https://ganyevaburulai-cell.github.io/guess-the-country3/" target="_blank">
+                        <img src="Screenshot_18.png" alt="Игра угадай страну">
+                    </a>
+                    <div class="project-info">
+                        <h3 data-i18n="projects.project3.title">Игра "Угадай страну"</h3>
+                        <p data-i18n="projects.project3.desc">Интерактивная игра на знание географии</p>
+                        <span class="project-tag" data-i18n="projects.project3.tag">GitHub</span>
+                    </div>
+                </div>
+
+                <div class="project-item">
+                    <a href="https://ganyevaburulai-cell.github.io/SPACE-ODYSSEY-./" target="_blank">
+                        <img src="Screenshot_19.png" alt="Игра угадай страну">
+                    </a>
+                    <div class="project-info">
+                        <h3 data-i18n="projects.project3.title">Игра SPACE-ODYSSEY</h3>
+                        <p data-i18n="projects.project3.desc">Простая игра чтобы развлечся</p>
+                        <span class="project-tag" data-i18n="projects.project3.tag">GitHub</span>
+                    </div>
+                </div>
+
+                <div class="project-item">
+                    <a href="https://ganyevaburulai-cell.github.io/Knowledge-Quest/" target="_blank">
+                        <img src="2Презентация2.jpg" alt="Игра для мозга">
+                    </a>
+                    <div class="project-info">
+                        <h3 data-i18n="projects.project3.title">Игра Knowledge-Quest</h3>
+                        <p data-i18n="projects.project3.desc">Игра для мозга</p>
+                        <span class="project-tag" data-i18n="projects.project3.tag">GitHub</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================================== -->
+        <!-- СТРАНИЦА: КОНТАКТЫ -->
+        <!-- ========================================================== -->
+        <section id="page-contact" class="page">
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <h2 data-i18n="contact.title">Связаться со мной</h2>
+                    <p data-i18n="contact.description">
+                        Если у вас есть интересный проект или вы хотите обсудить сотрудничество — 
+                        пишите! Я всегда открыта к новым идеям.
+                    </p>
+                    <ul class="contact-details">
+                        <li><i class="fas fa-envelope"></i> ganyevaburulai@gmail.com</li>
+                        <li><i class="fas fa-phone-alt"></i> +996 552 008 826</li>
+                        <li><i class="fas fa-map-marker-alt"></i> <span data-i18n="contact.location">Кыргызстан, Ош</span></li>
+                        <li><i class="fab fa-telegram"></i> @burulai_dev</li>
+                    </ul>
+                </div>
+                <form class="contact-form" onsubmit="event.preventDefault(); handleFormSubmit();">
+                    <input type="text" data-i18n-placeholder="contact.form.name" placeholder="Ваше имя" required>
+                    <input type="email" data-i18n-placeholder="contact.form.email" placeholder="Ваш Email" required>
+                    <input type="text" data-i18n-placeholder="contact.form.subject" placeholder="Тема сообщения">
+                    <textarea data-i18n-placeholder="contact.form.message" placeholder="Ваше сообщение..." required></textarea>
+                    <button type="submit" class="btn" data-i18n="contact.form.btn">Отправить сообщение</button>
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ============================================================ -->
+    <!-- ===================== ФУТЕР ================================= -->
+    <!-- ============================================================ -->
+    <footer class="footer">
+        <div class="container">
+            <div class="socials">
+                <a href="#" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                <a href="#" target="_blank" aria-label="Telegram"><i class="fab fa-telegram-plane"></i></a>
+                <a href="#" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="#" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            </div>
+            <p data-i18n="footer.copyright">© 2026 Ганыева Бурулай. Все права защищены.</p>
+        </div>
+    </footer>
+
+    <!-- ============================================================ -->
+    <!-- ===================== JAVASCRIPT ============================ -->
+    <!-- ============================================================ -->
+    <script>
+        /* ============================================================ */
+        /* ===================== ПЕРЕВОДЫ ============================== */
+        /* ============================================================ */
+
+        const translations = {
+            ru: {
+                nav: {
+                    home: "Главная",
+                    about: "Обо мне",
+                    skills: "Навыки",
+                    projects: "Проекты",
+                    contact: "Контакты"
+                },
+                home: {
+                    greeting: "Привет, я",
+                    name: "Ганыева Бурулай",
+                    description: "Разработчик веб-приложений и мультимедийных приложений",
+                    btn: "Смотреть проекты"
+                },
+                about: {
+                    title: "Немного обо мне",
+                    subhead: "Начинающий разработчик",
+                    text1: "Меня зовут Бурулай, я учусь на разработчика веб- и мультимедийных приложений.",
+                    text2: "Я два года обучаюсь в Профессиональном лицее №67 имени Жумаша Раимкулова по специальности «Разработчик веб- и мультимедийных приложений». Опыта официальной работы у меня пока нет, однако во время обучения я проходила трёхмесячную производственную практику, где получила практические навыки и приняла участие в разработке множества проектов.",
+                    stat1: { number: "2", label: "года обучения" },
+                    stat2: { number: "10+", label: "проектов" },
+                    stat3: { number: "3", label: "месяца практики" }
+                },
+                skills: {
+                    title: "Что я умею",
+                    subtitle: "Мои ключевые компетенции и инструменты",
+                    card1: {
+                        title: "Frontend-разработка",
+                        item1: "HTML5",
+                        item2: "CSS3",
+                        item3: "JavaScript (ES6+)",
+                        item4: "Адаптивная верстка",
+                        item5: "Flexbox и Grid Layout"
+                    },
+                    card2: {
+                        title: "Веб-дизайн",
+                        item1: "UI/UX основы",
+                        item2: "Создание современных интерфейсов",
+                        item3: "Работа с цветами и типографикой",
+                        item4: "Разработка макетов сайтов"
+                    },
+                    card3: {
+                        title: "Инструменты разработки",
+                        item1: "Visual Studio Code",
+                        item2: "Git и GitHub",
+                        item3: "Figma",
+                        item4: "Chrome DevTools"
+                    },
+                    card4: {
+                        title: "Мультимедийные технологии",
+                        item1: "Обработка изображений",
+                        item2: "Создание графических материалов",
+                        item3: "Подготовка контента для веб-сайтов"
+                    }
+                },
+                projects: {
+                    title: "Мои проекты",
+                    subtitle: "Несколько работ, которыми я горжусь",
+                    project1: {
+                        title: "Сайт лицея",
+                        desc: "Разработала сайт для Профессионального лицея №67",
+                        tag: "HTML/CSS/JS"
+                    },
+                    project2: {
+                        title: "ID карточки студентов",
+                        desc: "Дизайн идентификационных карточек для студентов",
+                        tag: "Веб-дизайн"
+                    },
+                    project3: {
+                        title: 'Игра "Угадай страну"',
+                        desc: "Интерактивная игра на знание географии",
+                        tag: "GitHub"
+                    }
+                },
+                contact: {
+                    title: "Связаться со мной",
+                    description: "Если у вас есть интересный проект или вы хотите обсудить сотрудничество — пишите! Я всегда открыта к новым идеям.",
+                    location: "Кыргызстан, Ош",
+                    form: {
+                        name: "Ваше имя",
+                        email: "Ваш Email",
+                        subject: "Тема сообщения",
+                        message: "Ваше сообщение...",
+                        btn: "Отправить сообщение"
+                    }
+                },
+                footer: {
+                    copyright: "© 2026 Ганыева Бурулай. Все права защищены."
+                }
+            },
+
+            en: {
+                nav: {
+                    home: "Home",
+                    about: "About",
+                    skills: "Skills",
+                    projects: "Projects",
+                    contact: "Contact"
+                },
+                home: {
+                    greeting: "Hi, I'm",
+                    name: "Burulai Ganyeva",
+                    description: "Web Application and Multimedia Developer",
+                    btn: "View Projects"
+                },
+                about: {
+                    title: "About Me",
+                    subhead: "Junior Developer",
+                    text1: "My name is Burulai, I'm studying to become a web and multimedia application developer.",
+                    text2: "I have been studying at Professional Lyceum No. 67 named after Zhumash Raimkulov for two years, majoring in 'Web and Multimedia Application Developer'. I don't have formal work experience yet, but during my studies I completed a three-month internship where I gained practical skills and participated in the development of many projects.",
+                    stat1: { number: "2", label: "years of study" },
+                    stat2: { number: "10+", label: "projects" },
+                    stat3: { number: "3", label: "months internship" }
+                },
+                skills: {
+                    title: "My Skills",
+                    subtitle: "My key competencies and tools",
+                    card1: {
+                        title: "Frontend Development",
+                        item1: "HTML5",
+                        item2: "CSS3",
+                        item3: "JavaScript (ES6+)",
+                        item4: "Responsive Layout",
+                        item5: "Flexbox & Grid Layout"
+                    },
+                    card2: {
+                        title: "Web Design",
+                        item1: "UI/UX Basics",
+                        item2: "Modern Interface Design",
+                        item3: "Color Theory & Typography",
+                        item4: "Website Mockups"
+                    },
+                    card3: {
+                        title: "Development Tools",
+                        item1: "Visual Studio Code",
+                        item2: "Git & GitHub",
+                        item3: "Figma",
+                        item4: "Chrome DevTools"
+                    },
+                    card4: {
+                        title: "Multimedia Technologies",
+                        item1: "Image Processing",
+                        item2: "Creating Graphic Materials",
+                        item3: "Web Content Preparation"
+                    }
+                },
+                projects: {
+                    title: "My Projects",
+                    subtitle: "A few works I'm proud of",
+                    project1: {
+                        title: "Lyceum Website",
+                        desc: "Developed a website for Professional Lyceum No. 67",
+                        tag: "HTML/CSS/JS"
+                    },
+                    project2: {
+                        title: "Student ID Cards",
+                        desc: "Design of student identification cards",
+                        tag: "Web Design"
+                    },
+                    project3: {
+                        title: 'Game "Guess the Country"',
+                        desc: "Interactive geography knowledge game",
+                        tag: "GitHub"
+                    }
+                },
+                contact: {
+                    title: "Get in Touch",
+                    description: "If you have an interesting project or want to discuss collaboration — write to me! I'm always open to new ideas.",
+                    location: "Kyrgyzstan, Osh",
+                    form: {
+                        name: "Your Name",
+                        email: "Your Email",
+                        subject: "Subject",
+                        message: "Your message...",
+                        btn: "Send Message"
+                    }
+                },
+                footer: {
+                    copyright: "© 2026 Burulai Ganyeva. All rights reserved."
+                }
+            },
+
+            kg: {
+                nav: {
+                    home: "Башкы бет",
+                    about: "Мен жөнүндө",
+                    skills: "Көндүмдөр",
+                    projects: "Долбоорлор",
+                    contact: "Байланыш"
+                },
+                home: {
+                    greeting: "Салам, мен",
+                    name: "Ганыева Бурулай",
+                    description: "Веб-жана мультимедиа колдонмолорун иштеп чыгуучу",
+                    btn: "Долбоорлорду көрүү"
+                },
+                about: {
+                    title: "Мен жөнүндө кыскача",
+                    subhead: "Башталгыч иштеп чыгуучу",
+                    text1: "Менин атым Бурулай, мен веб- жана мультимедиа колдонмолорун иштеп чыгуучу адистиги боюнча окуйм.",
+                    text2: "Мен Жумаш Райымкулов атындагы №67 кесиптик лицейинде эки жылдан бери 'Веб- жана мультимедиа колдонмолорун иштеп чыгуучу' адистиги боюнча билим алып жатам. Расмий жумуш тажрыйбам жок, бирок окуу убагында мен үч айлык өндүрүштүк практикадан өттүм, анда практикалык көндүмдөргө ээ болуп, көптөгөн долбоорлорду иштеп чыгууга катыштым.",
+                    stat1: { number: "2", label: "жыл окуу" },
+                    stat2: { number: "10+", label: "долбоор" },
+                    stat3: { number: "3", label: "ай практика" }
+                },
+                skills: {
+                    title: "Мен эмнени билем",
+                    subtitle: "Менин негизги компетенцияларым жана куралдарым",
+                    card1: {
+                        title: "Frontend-иштеп чыгуу",
+                        item1: "HTML5",
+                        item2: "CSS3",
+                        item3: "JavaScript (ES6+)",
+                        item4: "Адаптивдүү верстка",
+                        item5: "Flexbox жана Grid Layout"
+                    },
+                    card2: {
+                        title: "Веб-дизайн",
+                        item1: "UI/UX негиздери",
+                        item2: "Заманбап интерфейстерди түзүү",
+                        item3: "Түстөр жана типографика менен иштөө",
+                        item4: "Сайттардын макеттерин иштеп чыгуу"
+                    },
+                    card3: {
+                        title: "Иштеп чыгуу куралдары",
+                        item1: "Visual Studio Code",
+                        item2: "Git жана GitHub",
+                        item3: "Figma",
+                        item4: "Chrome DevTools"
+                    },
+                    card4: {
+                        title: "Мультимедиа технологиялары",
+                        item1: "Сүрөттөрдү иштетүү",
+                        item2: "Графикалык материалдарды түзүү",
+                        item3: "Веб-сайттар үчүн контент даярдоо"
+                    }
+                },
+                projects: {
+                    title: "Менин долбоорлорум",
+                    subtitle: "Мен сыймыктанган бир нече иштер",
+                    project1: {
+                        title: "Лицейдин сайты",
+                        desc: "№67 кесиптик лицейи үчүн сайт иштеп чыктым",
+                        tag: "HTML/CSS/JS"
+                    },
+                    project2: {
+                        title: "Студенттердин ID карточкалары",
+                        desc: "Студенттер үчүн идентификациялык карточкалардын дизайны",
+                        tag: "Веб-дизайн"
+                    },
+                    project3: {
+                        title: '"Өлкөнү тап" оюну',
+                        desc: "Географияны билүүгө арналган интерактивдүү оюн",
+                        tag: "GitHub"
+                    }
+                },
+                contact: {
+                    title: "Мени менен байланышыңыз",
+                    description: "Эгерде сизде кызыктуу долбоор болсо же кызматташтыкты талкуулагыңыз келсе — жазыңыз! Мен ар дайым жаңы идеяларга ачыкмын.",
+                    location: "Кыргызстан, Ош",
+                    form: {
+                        name: "Сиздин атыңыз",
+                        email: "Сиздин Email",
+                        subject: "Каттын темасы",
+                        message: "Сиздин катыңыз...",
+                        btn: "Кат жөнөтүү"
+                    }
+                },
+                footer: {
+                    copyright: "© 2026 Ганыева Бурулай. Бардык укуктар корголгон."
+                }
+            }
+        };
+
+        /* ============================================================ */
+        /* ===================== ТЕКУЩИЙ ЯЗЫК ========================== */
+        /* ============================================================ */
+
+        let currentLang = localStorage.getItem('preferredLanguage') || 'ru';
+
+        /* ============================================================ */
+        /* ===================== ПРИМЕНЕНИЕ ПЕРЕВОДОВ ================== */
+        /* ============================================================ */
+
+        function applyTranslations(lang) {
+            const t = translations[lang];
+            if (!t) return;
+
+            document.querySelectorAll('[data-i18n]').forEach(el => {
+                const key = el.dataset.i18n;
+                const keys = key.split('.');
+                let value = t;
+                for (const k of keys) {
+                    if (value && value[k] !== undefined) {
+                        value = value[k];
+                    } else {
+                        value = null;
+                        break;
+                    }
+                }
+                if (value !== null && typeof value === 'string') {
+                    el.textContent = value;
+                }
+            });
+
+            document.querySelectorAll('[data-i18n-placeholder]').forEach(el => {
+                const key = el.dataset.i18nPlaceholder;
+                const keys = key.split('.');
+                let value = t;
+                for (const k of keys) {
+                    if (value && value[k] !== undefined) {
+                        value = value[k];
+                    } else {
+                        value = null;
+                        break;
+                    }
+                }
+                if (value !== null && typeof value === 'string') {
+                    el.placeholder = value;
+                }
+            });
+
+            document.querySelectorAll('.lang-btn').forEach(btn => {
+                btn.classList.remove('active');
+                if (btn.dataset.lang === lang) {
+                    btn.classList.add('active');
+                }
+            });
+
+            localStorage.setItem('preferredLanguage', lang);
+            currentLang = lang;
+            document.documentElement.lang = lang;
+        }
+
+        /* ============================================================ */
+        /* ===================== НАВИГАЦИЯ ============================= */
+        /* ============================================================ */
+
+        function navigateTo(pageId) {
+            const pages = document.querySelectorAll('.page');
+            const navLinks = document.querySelectorAll('.nav-link');
+
+            pages.forEach(page => page.classList.remove('active'));
+
+            const targetPage = document.getElementById('page-' + pageId);
+            if (targetPage) {
+                targetPage.classList.add('active');
+            }
+
+            navLinks.forEach(link => {
+                link.classList.remove('active');
+                if (link.dataset.page === pageId) {
+                    link.classList.add('active');
+                }
+            });
+
+            if (history.pushState) {
+                history.pushState(null, null, '#' + pageId);
+            }
+
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        /* ============================================================ */
+        /* ===================== ОБРАБОТЧИКИ СОБЫТИЙ =================== */
+        /* ============================================================ */
+
+        document.addEventListener('DOMContentLoaded', function() {
+            applyTranslations(currentLang);
+
+            document.querySelectorAll('.nav-link').forEach(link => {
+                link.addEventListener('click', function() {
+                    const pageId = this.dataset.page;
+                    if (pageId) {
+                        navigateTo(pageId);
+                    }
+                });
+            });
+
+            document.querySelectorAll('.lang-btn').forEach(btn => {
+                btn.addEventListener('click', function() {
+                    const lang = this.dataset.lang;
+                    if (lang && lang !== currentLang) {
+                        applyTranslations(lang);
+                    }
+                });
+            });
+
+            const hash = window.location.hash.replace('#', '');
+            const validPages = ['home', 'about', 'skills', 'projects', 'contact'];
+            if (hash && validPages.includes(hash)) {
+                navigateTo(hash);
+            } else {
+                navigateTo('home');
+            }
+        });
+
+        window.addEventListener('hashchange', function() {
+            const hash = window.location.hash.replace('#', '');
+            const validPages = ['home', 'about', 'skills', 'projects', 'contact'];
+            if (hash && validPages.includes(hash)) {
+                navigateTo(hash);
+            }
+        });
+
+        /* ============================================================ */
+        /* ===================== ОБРАБОТКА ФОРМЫ ======================= */
+        /* ============================================================ */
+
+        function handleFormSubmit() {
+            const messages = {
+                ru: 'Спасибо! Ваше сообщение отправлено (демо-режим).',
+                en: 'Thank you! Your message has been sent (demo mode).',
+                kg: 'Рахмат! Сиздин катыңыз жөнөтүлдү (демо-режим).'
+            };
+            alert(messages[currentLang] || messages.ru);
+
+            const form = document.querySelector('.contact-form');
+            if (form) {
+                form.reset();
+            }
+        }
+
+        document.addEventListener('DOMContentLoaded', function() {
+            const contactForm = document.querySelector('.contact-form');
+            if (contactForm) {
+                contactForm.addEventListener('submit', function(e) {
+                    e.preventDefault();
+                    handleFormSubmit();
+                });
+            }
+        });
+    </script>
+
+</body>
+</html>
